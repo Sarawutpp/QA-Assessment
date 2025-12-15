@@ -1,0 +1,18 @@
+# 1. Ignore Virtual Environment
+venv/
+env/
+
+# 2. Ignore Robot Framework Results
+log.html
+report.html
+output.xml
+*.png
+screenshots/
+
+# 3. Ignore Python Cache
+__pycache__/
+*.pyc
+
+# 4. IDE Settings
+.vscode/
+.idea/
